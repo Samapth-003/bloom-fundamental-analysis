@@ -1,6 +1,4 @@
-*
-!requirements.txt
-!bloom_fundamental_analysis/
-!bloom_fundamental_analysis/**
-**/__pycache__/
-**/*.pyc
+.git
+.github
+.data
+test
